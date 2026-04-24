@@ -13,6 +13,7 @@ Daily curated deep dives from selected engineering blogs.
   - System design/architecture pattern
   - Visual explanation (ASCII diagram)
   - Practical implementation example
+- One interactive visual demo per day in `apps/YYYY-MM-DD-<slug>/` that illustrates a concept from the digest.
 
 ## Source policy
 - Prefer posts from the approved collection list.
